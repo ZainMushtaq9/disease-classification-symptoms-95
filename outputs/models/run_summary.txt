@@ -1,0 +1,11 @@
+Disease classification from symptoms - KNN + TF-IDF - run summary
+Dataset rows: 1200
+Train n: 960, test n: 240
+Test accuracy: 0.9708 (233/240)
+Precision (macro): 0.9766
+Recall (macro): 0.9624
+F1 (macro): 0.9670
+5-fold CV mean accuracy (train): 0.8948 (std 0.0106)
+Majority-class test accuracy: 0.0542
+Seed: 42
+Note: text is tokenised with a plain lowercase letter pattern and a built-in English stopword list, because the NLTK data download is blocked in this environment.
