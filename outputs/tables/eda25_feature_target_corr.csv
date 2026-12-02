@@ -1,0 +1,11 @@
+word,total,Psoriasis,Varicose Veins,Typhoid,Chicken pox,Impetigo,Dengue,Fungal infection,Common Cold,Pneumonia,Dimorphic Hemorrhoids,Arthritis,Acne,Bronchial Asthma,Hypertension,Migraine,Cervical spondylosis,Jaundice,Malaria,urinary tract infection,allergy,gastroesophageal reflux disease,drug reaction,peptic ulcer disease,diabetes
+pain,278,16,7,29,4,2,31,0,2,2,12,0,0,0,39,0,44,34,10,11,5,13,7,10,0
+fever,239,0,0,24,22,19,22,0,9,12,0,0,0,47,0,0,0,36,39,4,3,0,2,0,0
+skin,265,40,16,0,13,14,6,50,0,0,0,0,49,0,0,0,0,45,0,0,13,0,14,0,5
+itching,105,5,0,0,14,0,4,20,1,0,4,0,1,0,0,0,0,18,34,0,2,0,2,0,0
+headache,133,0,0,15,13,3,12,0,0,0,0,0,0,0,40,0,0,0,50,0,0,0,0,0,0
+cough,130,0,0,0,0,0,0,0,13,18,0,0,0,43,0,0,43,0,0,0,8,0,0,0,5
+fatigue,26,1,0,1,1,1,2,0,1,4,0,0,0,4,0,0,0,11,0,0,0,0,0,0,0
+nausea,78,0,0,4,0,0,1,0,0,0,0,0,0,0,0,0,0,14,43,3,2,4,4,3,0
+swelling,26,0,6,0,0,0,1,0,1,0,0,12,0,0,0,0,0,0,0,0,6,0,0,0,0
+rash,123,15,5,0,9,19,4,18,0,0,0,0,48,0,0,0,0,5,0,0,0,0,0,0,0

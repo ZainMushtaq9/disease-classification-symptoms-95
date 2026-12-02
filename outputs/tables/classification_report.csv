@@ -1,0 +1,28 @@
+,precision,recall,f1-score,support
+Acne,1.0,1.0,1.0,7.0
+Arthritis,1.0,1.0,1.0,10.0
+Bronchial Asthma,1.0,1.0,1.0,11.0
+Cervical spondylosis,1.0,1.0,1.0,7.0
+Chicken pox,0.8571,1.0,0.9231,12.0
+Common Cold,1.0,1.0,1.0,12.0
+Dengue,0.9167,0.9167,0.9167,12.0
+Dimorphic Hemorrhoids,1.0,1.0,1.0,7.0
+Fungal infection,1.0,1.0,1.0,13.0
+Hypertension,1.0,1.0,1.0,10.0
+Impetigo,1.0,1.0,1.0,11.0
+Jaundice,1.0,1.0,1.0,11.0
+Malaria,0.9167,1.0,0.9565,11.0
+Migraine,1.0,1.0,1.0,10.0
+Pneumonia,1.0,1.0,1.0,11.0
+Psoriasis,1.0,0.6667,0.8,6.0
+Typhoid,1.0,0.8889,0.9412,9.0
+Varicose Veins,1.0,0.9167,0.9565,12.0
+allergy,0.9231,1.0,0.96,12.0
+diabetes,1.0,1.0,1.0,8.0
+drug reaction,1.0,0.8,0.8889,5.0
+gastroesophageal reflux disease,0.9167,1.0,0.9565,11.0
+peptic ulcer disease,0.9091,0.9091,0.9091,11.0
+urinary tract infection,1.0,1.0,1.0,11.0
+accuracy,0.9708,0.9708,0.9708,0.9708
+macro avg,0.9766,0.9624,0.967,240.0
+weighted avg,0.973,0.9708,0.9701,240.0

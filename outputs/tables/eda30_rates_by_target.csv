@@ -1,0 +1,25 @@
+label,text_length,word_count
+Fungal infection,224.0,41.0
+Dimorphic Hemorrhoids,207.0,39.0
+Arthritis,206.0,35.0
+Common Cold,205.5,37.5
+Pneumonia,202.5,37.0
+Bronchial Asthma,198.0,37.5
+Jaundice,192.0,34.0
+Migraine,183.5,24.5
+Malaria,179.0,30.0
+urinary tract infection,174.5,32.0
+Impetigo,170.0,32.0
+Dengue,164.5,32.0
+Typhoid,161.5,29.0
+Psoriasis,159.5,29.5
+Cervical spondylosis,159.0,28.0
+gastroesophageal reflux disease,157.0,30.0
+peptic ulcer disease,155.0,28.0
+Acne,154.5,26.0
+Varicose Veins,151.5,28.5
+Chicken pox,150.0,30.0
+diabetes,145.5,25.0
+drug reaction,143.0,24.5
+allergy,142.0,26.0
+Hypertension,139.5,24.0

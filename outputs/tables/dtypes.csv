@@ -1,0 +1,5 @@
+column,dtype,non_null,unique
+label,str,1200,24
+text,str,1200,1153
+text_length,int64,1200,178
+word_count,int64,1200,41
